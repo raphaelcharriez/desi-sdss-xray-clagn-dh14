@@ -1,0 +1,98 @@
+\documentclass[twocolumn]{aastex631}
+\usepackage{amsmath}
+\usepackage{graphicx}
+\usepackage{booktabs}
+
+\shorttitle{Three X-Ray-Selected SDSS--DESI Changing-Look AGNs}
+\shortauthors{Charriez}
+
+\begin{document}
+
+\title{Three Nuclear-Locked Spectroscopic Changing-Look Active Galactic Nuclei from a Blind X-Ray-Selected SDSS DR17 to DESI DR1 Search, Including Live 2025 Optical Re-Ignition in SDSS J130926.27+534130.6}
+
+\author{Raphael Charriez}
+\affiliation{Independent Researcher}
+
+\begin{abstract}
+We report a blind, X-ray-selected optical spectroscopic state-change search comparing archival SDSS DR17 spectra (2000--2016) against DESI DR1 coadded spectra (2021--2022) across 1,095 high-latitude ($|b| \ge 20^\circ$, $0.015 \le z \le 0.38$) X-ray point sources drawn from eRASS1, XMM-Newton (4XMM/5XMM), and Swift-XRT LSXPS. Using narrow [\ion{O}{3}]~$\lambda 5007$ flux calibration, strictly masked broad-wing H$\alpha$/H$\beta$ metrics, and sub-arcsecond SDSS--DESI fiber alignment checks, our pipeline blindly recovers six previously published changing-look AGNs (CL-AGNs) and coronal-line tidal disruption events---including J1554+3629, J1011+5442, Mrk~1018, LEDA~94170, 2MASX~J07565279+2919423, and the coronal-line TDE VT~J154843.06+220812.6 ([\ion{Fe}{10}]~$\lambda 6374$ jumping from $0.7\sigma$ to $14.5\sigma$)---while holding 13 static QSO negative controls flat (median $\Delta\mathrm{H}\beta = +1.4\sigma$) and explicitly rejecting four off-nuclear DESI fiber artifacts ($\Delta\theta = 1.45''$--$1.96''$, including Mrk~864). After exhaustive SIMBAD and 2022--2026 CL-AGN literature auditing, we identify three undocumented, nuclear-locked ($\Delta\theta = 0.053''$--$0.068''$), radio-quiet (VLASS 3\,GHz $< 0.45$\,mJy) CL-AGNs: (1) \textbf{SDSS~J115907.82+494657.8} (5XMM~J115907.9+494658, $z=0.2097$, previously cataloged as a Chandra ``normal galaxy'' in 2023), a dramatic turn-on CL-AGN transitioning over 19.8\,yr from a flat narrow-line spectrum to a broad-line AGN with $\mathrm{FWHM}(\mathrm{H}\alpha) = 7{,}581\,\mathrm{km\,s^{-1}}$ ($\Delta\mathrm{H}\alpha = +51.8\sigma$, $\log M_{\rm BH}/M_\odot = 8.33$); (2) \textbf{SDSS~J130926.27+534130.6} (5XMM~J130926.2+534131, $z=0.1823$, $\log M_{\rm BH}/M_\odot = 7.44$), a rapid 5.7\,yr turn-off whose broad H$\beta$, \ion{He}{2}~$\lambda 4686$, and H$\alpha$ collapsed alongside a $-25\%$ cumulative unWISE W2 decline to a 2022 ZTF minimum ($g = 19.23$), followed by a live $+0.78$\,mag optical re-ignition in 2025 ZTF monitoring ($g = 18.45$); and (3) \textbf{SDSS~J133628.61+063933.7} (1eRASS~J133628.5+063933, $z=0.2814$, $\log M_{\rm BH}/M_\odot = 8.98$), a complete 15.2\,yr turn-off of an ultra-broad ($\mathrm{FWHM} = 11{,}040\,\mathrm{km\,s^{-1}}$) H$\alpha$ emitter with pixel-identical [\ion{O}{3}] and [\ion{S}{2}] narrow lines.
+\end{abstract}
+
+\keywords{Active galactic nuclei (16) --- Quasars (1319) --- Seyfert galaxies (1447) --- X-ray active galactic nuclei (2035) --- Time domain astronomy (2109)}
+
+\section{Introduction}
+Changing-look active galactic nuclei (CL-AGNs) undergo dramatic transitions between broad-line (Type~1) and narrow-line (Type~2) spectroscopic states on timescales of years to decades---orders of magnitude faster than classical viscous timescales in standard thin accretion disks \citep{LaMassa2015,Runnoe2016,Ricci2023}. While large cross-matches between the Sloan Digital Sky Survey (SDSS) and the Dark Energy Spectroscopic Instrument (DESI) Data Release~1 have recently expanded statistical CL-AGN catalogs \citep{Guo2025}, X-ray-selected multi-epoch spectral comparisons remain uniquely sensitive to rapid state changes, low-luminosity turn-ons, and high-ionization coronal-line transients, while simultaneously providing an independent physical anchor on nuclear accretion luminosity.
+
+Crucially, comparing $3''$/$2''$ SDSS fibers against $1.5''$ DESI fibers introduces two notorious failure modes: (i) host-aperture contrast enhancement in smaller fibers, and (ii) off-nuclear fiber targeting where a DESI fiber falls $1.4''$--$2.0''$ away from the active nucleus on a star-forming knot or companion galaxy, mimicking a false ``turn-off.'' Here we present a strictly calibrated, blind X-ray-selected SDSS~DR17~$\rightarrow$~DESI~DR1 spectroscopic search that enforces narrow [\ion{O}{3}]~$\lambda 5007$ flux calibration, sub-arcsecond nuclear fiber locking ($\Delta\theta < 0.3''$), independent 14-year pixel-level unWISE mid-IR and 2018--2025 ZTF optical photometry, and direct multi-epoch VLASS 3\,GHz radio imaging.
+
+\section{Data and Blind Search Methodology}
+We queried high-latitude ($|b| \ge 20^\circ$, $\delta \ge -10^\circ$) point-like X-ray sources via HEASARC TAP from eRASS1 ($F_{0.2-2.3} \ge 2.0\times10^{-13}\,\mathrm{erg\,s^{-1}\,cm^{-2}}$, $\mathrm{DET\_LIKE\_0} \ge 25$; 11,734 sources), XMM-Newton SSC ($F_{\rm EP} \ge 2.5\times10^{-13}\,\mathrm{erg\,s^{-1}\,cm^{-2}}$; 5,785 sources), and the live UKSSDC Swift-XRT LSXPS transient catalog (1,353 entries). Cross-matching against SDSS DR17 \texttt{SpecObj} ($0.015 \le z \le 0.38$, \texttt{zWarning}=0, $\le 5''$) yielded 2,779 unique X-ray galaxies (493 narrow-line/quiescent galaxies and 2,286 broad-line/QSO systems), plus five injected published CL-AGN positive controls.
+
+Mapping every galaxy to its exact \texttt{nside=64} nested HEALPix pixel across DESI DR1 \texttt{main/bright}, \texttt{main/dark}, and \texttt{sv3} \texttt{redrock} catalogs yielded 1,095 clean multi-epoch spectroscopic pairs (\texttt{ZWARN}=0, $|\Delta z| < 0.01$), including three injected positive controls (J0159+0033, J1011+5442, J1554+3629). We prioritized all 43 pure narrow/quiescent SDSS \texttt{GALAXY}~$\rightarrow$~DESI \texttt{QSO} flips, all 94 SDSS \texttt{QSO/BROADLINE}~$\rightarrow$~DESI \texttt{GALAXY} flips, 123 narrow-line X-ray galaxies, 3 positive controls, and 15 static \texttt{QSO}~$\rightarrow$~\texttt{QSO} negative controls (276 priority pairs), streaming raw SDSS DR17 lite FITS and raw DESI DR1 coadd B/R/Z 1D rows via HTTP \texttt{Range} slicing (225 pairs successfully analyzed with zero server errors).
+
+Each DESI spectrum was scaled to SDSS using the integrated narrow [\ion{O}{3}]~$\lambda 5007$ line ($4990$--$5025$\,\AA\ rest) whenever detected at $>5\sigma$ in both epochs (falling back to $5090$--$5200$\,\AA\ continuum otherwise). To eliminate narrow-line contamination, we measured broad H$\beta$ wings ($4790$--$4846$ and $4876$--$4925$\,\AA), broad H$\alpha$ wings ($6455$--$6532$ and $6602$--$6685$\,\AA, strictly masking narrow H$\alpha$ + [\ion{N}{2}]), blue continuum ratio ($F_{4050}/F_{5600}$), and coronal [\ion{Fe}{10}]~$\lambda 6374$ / [\ion{Fe}{14}]~$\lambda 5303$ lines.
+
+\section{Blind Validation and Artifact Rejection}
+As shown in Figure~\ref{fig:controls}, our automated metrics achieved a clean blind validation record across both CL-AGNs and coronal-line TDEs:
+\begin{itemize}
+\item \textbf{Six blind published recoveries:} We recovered injected CL-AGNs J1554+3629 ($\Delta\mathrm{H}\beta=+17.5\sigma$, $\Delta\mathrm{H}\alpha=+48.2\sigma$), J1011+5442 ($\Delta\mathrm{H}\beta=+11.1\sigma$, $\Delta\mathrm{H}\alpha=+28.6\sigma$), and J0159+0033 ($\Delta\mathrm{H}\alpha=+4.2\sigma$), and blindly rediscovered three additional published systems inside the X-ray parent sample: Mrk~1018 (5XMM~J020615.9$-$001729, $\Delta\mathrm{H}\alpha=-74.5\sigma$), LEDA~94170 (1eRASS~J112008.6+341843, \citealt{LopezNavas2022}; $\Delta\mathrm{H}\alpha=+20.3\sigma$), 2MASX~J07565279+2919423 (1eRASS~J075653.1+291940, \citealt{Ward2024}; $\Delta\mathrm{H}\alpha=+42.4\sigma$), and the coronal-line TDE VT~J154843.06+220812.6 (5XMM~J154842.9+220810, \citealt{Somalwar2022}; [\ion{Fe}{10}]~$\lambda 6374$ rising from $0.69\sigma$ to $14.51\sigma$, Figure~\ref{fig:controls}b).
+\item \textbf{Flat static controls:} Thirteen static broad-line QSO negative controls showed median $\Delta\mathrm{H}\beta = +1.38\sigma$ and median continuum ratio $1.11\times$.
+\item \textbf{Off-nuclear fiber rejection:} Four large apparent ``turn-offs'' hit our $4.0\times$ calibration cap and were traced to off-nuclear DESI fiber placements ($\Delta\theta = 1.45''$--$1.96''$ from the SDSS nuclear center, including Mrk~864 at $1.96''$, LEDA~1069960 at $1.45''$, 1eRASS~J085443.6+401909 at $1.64''$, and LEDA~3096192 at $1.79''$; Figure~\ref{fig:controls}c). All four were strictly rejected.
+\end{itemize}
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{fig1_dh14_clagn_spectra.png}
+\caption{Raw SDSS DR17 (blue) versus calibrated DESI DR1 (red) rest-frame spectra around H$\beta$+[\ion{O}{3}] (left) and H$\alpha$+[\ion{N}{2}]+[\ion{S}{2}] (center), alongside 2018--2025 ZTF $g/r$ light curves and $26''$ Legacy Survey DR10 optical insets (right) for our three undocumented, nuclear-locked ($\Delta\theta = 0.053''$--$0.068''$) changing-look AGNs. Shaded orange bands indicate the masked broad H$\alpha$ wing measurement windows. In the middle row (SDSS~J130926.27+534130.6), the 2022 DESI spectrum catches the source right at its optical minimum ($g=19.23$), followed by a live $+0.78$\,mag optical re-ignition in 2025 ZTF ($g=18.45$).}
+\label{fig:spectra}
+\end{figure*}
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{fig2_dh14_controls_and_fibers.png}
+\caption{Blind validation and quality control. (a) Broad H$\alpha$ versus broad H$\beta$ wing significance changes across our 225 analyzed pairs, separating our three undocumented CL-AGNs (red diamonds) and five blind published CL-AGN recoveries (blue stars) from 13 static QSO negative controls (gray squares). (b) Blind rediscovery of emergent [\ion{Fe}{10}]~$\lambda 6374$ ($0.7\sigma \rightarrow 14.5\sigma$) in the coronal-line TDE VT~J154843.06+220812.6. (c) SDSS--DESI fiber separation versus narrow-line calibration scale factor cleanly separating nuclear-locked real CL-AGNs ($\Delta\theta \le 0.07''$, scale $0.93$--$1.06$) from rejected off-nuclear DESI fiber placements ($\Delta\theta = 1.45''$--$1.96''$).}
+\label{fig:controls}
+\end{figure*}
+
+\section{Three Undocumented Nuclear-Locked Changing-Look AGNs}
+Auditing all surviving nuclear-locked ($\Delta\theta < 0.3''$) transitions against complete SIMBAD reference histories through December 2026 (which include \citealt{Guo2025}, \citealt{Zeltyn2024}, \citealt{Ward2024}, and \citealt{LopezNavas2022}) yields three undocumented spectroscopic CL-AGNs (Figure~\ref{fig:spectra} and Table~\ref{tab:summary}). We adopt a flat $\Lambda$CDM cosmology ($H_0 = 70\,\mathrm{km\,s^{-1}\,Mpc^{-1}}$, $\Omega_m = 0.3$) and estimate single-epoch virial black hole masses from the bright-state broad H$\alpha$ Gaussian fits using \citet{GreeneHo2005}.
+
+\begin{deluxetable*}{lcccccccccc}
+\tablecaption{Properties of the Three Undocumented Nuclear-Locked SDSS DR17 $\rightarrow$ DESI DR1 Changing-Look AGNs \label{tab:summary}}
+\tablehead{
+\colhead{SDSS Name} & \colhead{X-Ray ID} & \colhead{$z$} & \colhead{Epochs} & \colhead{$\Delta\theta$} & \colhead{Scale} & \colhead{$\Delta\mathrm{H}\beta$ / $\Delta\mathrm{H}\alpha$} & \colhead{FWHM$_{\rm H\alpha}$} & \colhead{$\log M_{\rm BH}$} & \colhead{$L_X$} & \colhead{Transition} \\
+\colhead{} & \colhead{} & \colhead{} & \colhead{(SDSS $\rightarrow$ DESI)} & \colhead{($''$)} & \colhead{} & \colhead{($\sigma$)} & \colhead{($\mathrm{km\,s^{-1}}$)} & \colhead{($M_\odot$)} & \colhead{($\mathrm{erg\,s^{-1}}$)} & \colhead{}
+}
+\startdata
+J115907.82+494657.8 & 5XMM J115907.9+494658 & 0.2097 & 2002-06 $\rightarrow$ 2022-03 & 0.053 & 1.06 & $+9.3$ / $+51.8$ & 7,581 & 8.33 & $1.33\times10^{44}$ & Turn-On \\
+J130926.27+534130.6 & 5XMM J130926.2+534131 & 0.1823 & 2016-05 $\rightarrow$ 2022-01 & 0.067 & 0.93 & $-5.5$ / $-12.0$ & 3,185 & 7.44 & $2.08\times10^{44}$ & Turn-Off $\rightarrow$ 2025 On \\
+J133628.61+063933.7 & 1eRASS J133628.5+063933 & 0.2814 & 2007-02 $\rightarrow$ 2022-05 & 0.068 & 0.94 & $-10.7$ / $-22.6$ & 11,040 & 8.98 & $5.28\times10^{43}$ & Total Turn-Off \\
+\enddata
+\tablecomments{All three sources are radio-quiet in multi-epoch VLASS 1--4 3\,GHz quicklook cutouts ($<0.45$\,mJy $3\sigma$ upper limits). Virial $\log(M_{\rm BH}/M_\odot)$ values are derived from the bright-state broad H$\alpha$ line using \citet{GreeneHo2005}.}
+\end{deluxetable*}
+
+\subsection{SDSS J115907.82+494657.8: A Dramatic 19.8-Year Turn-On}
+Located at $z = 0.2097$ ($d_L = 1{,}033$\,Mpc) and previously listed in the Chandra Source Catalog ``Normal Galaxy Sample'' \citep{Kim2023}, SDSS~J115907.82+494657.8 exhibited a flat, narrow-line star-forming galaxy spectrum in SDSS (2002 June 17) with no statistically significant broad H$\beta$ ($2.5\sigma$). By 2022 March 18 in DESI DR1 ($\Delta\theta = 0.053''$, scale $1.06$), a luminous, ultra-broad Balmer emission complex emerged cleanly across both H$\beta$ ($\Delta\mathrm{H}\beta = +9.3\sigma$) and H$\alpha$ ($\Delta\mathrm{H}\alpha = +51.8\sigma$, $\mathrm{FWHM} = 7{,}581\,\mathrm{km\,s^{-1}}$, $L_{\rm H\alpha,broad} = 2.47\times10^{42}\,\mathrm{erg\,s^{-1}}$, $\log M_{\rm BH}/M_\odot = 8.33$), accompanied by a $1.49\times$ blue continuum hardening ($F_{4050}/F_{5600}$). ZTF monitoring ($N_g=733$, $N_r=929$) confirms ongoing active continuum variability ($\Delta g_{10-90}=0.40$\,mag) with $g=18.60$ in 2025, while VLASS Epochs~1--3 confirm radio-quiet emission ($<0.40$\,mJy).
+
+\subsection{SDSS J130926.27+534130.6: Rapid Turn-Off Followed by Live 2025 Re-Ignition}
+At $z = 0.1823$ ($d_L = 884$\,Mpc, $L_X = 2.08\times10^{44}\,\mathrm{erg\,s^{-1}}$), SDSS~J130926.27+534130.6 was a luminous broad-line quasar in SDSS-IV (2016 May 11; $\mathrm{FWHM}_{\rm H\alpha} = 3{,}185\,\mathrm{km\,s^{-1}}$, $\log M_{\rm BH}/M_\odot = 7.44$) with prominent broad H$\beta$ ($20.5\sigma$) and \ion{He}{2}~$\lambda 4686$. Just 5.7\,yr later in DESI DR1 (2022 January 20; $\Delta\theta = 0.067''$, [\ion{O}{3}] scale $0.93$), broad H$\beta$, \ion{He}{2}, and the broad H$\alpha$ wings collapsed by $3.8\times$ ($\Delta\mathrm{H}\alpha = -12.0\sigma$) while narrow [\ion{O}{3}]~$\lambda\lambda 4959,5007$, [\ion{O}{1}]~$\lambda 6300$, and [\ion{S}{2}]~$\lambda\lambda 6716,6731$ remained pixel-identical. Independently, cumulative pixel-level unWISE W2 photometry declined monotonically by $-25\%$ from AllWISE through neo11, and ZTF $g$ ($N=1{,}747$) dimmed steadily from $g = 18.87$ (2018) to its exact minimum $g = 19.23$ in 2022---precisely when DESI observed the turned-off state. Remarkably, ZTF monitoring reveals a rapid live re-ignition starting in late 2024 and accelerating through 2025, brightening by $+0.78$\,mag in $g$ ($19.23 \rightarrow 18.45$) and $+0.54$\,mag in $r$ ($18.63 \rightarrow 18.09$). Its relatively modest black hole mass ($\sim 2.8\times10^7\,M_\odot$) naturally favors rapid thermal/viscous state cycling on multi-year timescales, making it a premier target for immediate follow-up spectroscopy to confirm broad-line re-emergence.
+
+\subsection{SDSS J133628.61+063933.7: Total Disappearance of an Ultra-Broad H$\alpha$ Emitter}
+With only five prior SIMBAD entries (and only Gaia EDR3 since 2020), SDSS~J133628.61+063933.7 ($z = 0.2814$, $d_L = 1{,}443$\,Mpc, $L_{X,0.2-2.3} = 5.28\times10^{43}\,\mathrm{erg\,s^{-1}}$) displayed a striking, ultra-broad ($\mathrm{FWHM} = 11{,}040\,\mathrm{km\,s^{-1}}$, $L_{\rm H\alpha,broad} = 9.23\times10^{42}\,\mathrm{erg\,s^{-1}}$, $\log M_{\rm BH}/M_\odot = 8.98$) asymmetric/double-peaked H$\alpha$ complex and broad H$\beta$ ($13.6\sigma$) in SDSS (2007 February 25). By 2022 May 23 in DESI DR1 ($\Delta\theta = 0.068''$, [\ion{O}{3}] scale $0.94$), the entire broad Balmer line region disappeared completely (broad H$\beta$ $13.6\sigma \rightarrow -1.6\sigma$; broad H$\alpha$ flux dropping by $28\times$, $\Delta\mathrm{H}\alpha = -22.6\sigma$), leaving only razor-sharp, pixel-identical narrow lines. VLASS Epochs~1--3 show no radio jet ($<0.45$\,mJy), favoring an intrinsic accretion-rate drop onto a $\sim 10^9\,M_\odot$ black hole.
+
+\section{Conclusion}
+Our blind X-ray-selected SDSS~DR17~$\rightarrow$~DESI~DR1 search demonstrates that combining narrow [\ion{O}{3}] calibration with strict sub-arcsecond nuclear fiber locking cleanly separates genuine spectroscopic state changes from off-nuclear fiber artifacts. We present three undocumented, radio-quiet CL-AGNs spanning nearly two decades in black hole mass ($\log M_{\rm BH}/M_\odot = 7.44$--$8.98$), led by the live 2025 optical re-ignition of SDSS~J130926.27+534130.6, which warrants urgent spectroscopic follow-up to witness a recurrent broad-line region reawakening in real time.
+
+\begin{thebibliography}{}
+\bibitem[Greene \& Ho(2005)]{GreeneHo2005} Greene, J. E., \& Ho, L. C. 2005, \apj, 630, 122
+\bibitem[Guo et al.(2025)]{Guo2025} Guo, W.-J., Zou, H., Greenwell, C. L., et al. 2025, \apjs, 278, 28
+\bibitem[Kim et al.(2023)]{Kim2023} Kim, D.-W., Cassity, A., Bhatt, B., et al. 2023, \apjs, 268, 17
+\bibitem[LaMassa et al.(2015)]{LaMassa2015} LaMassa, S. M., Cales, S., Moran, E. C., et al. 2015, \apj, 800, 144
+\bibitem[L\'opez-Navas et al.(2022)]{LopezNavas2022} L\'opez-Navas, E., Mart\'inez-Aldama, M. L., Bernal, S., et al. 2022, \mnras, 513, L57
+\bibitem[Ricci \& Trakhtenbrot(2023)]{Ricci2023} Ricci, C., \& Trakhtenbrot, B. 2023, Nature Astronomy, 7, 1282
+\bibitem[Runnoe et al.(2016)]{Runnoe2016} Runnoe, J. C., Cales, S., Ruan, J. J., et al. 2016, \mnras, 455, 1691
+\bibitem[Somalwar et al.(2022)]{Somalwar2022} Somalwar, J. J., Ravi, V., Dong, D. Z., et al. 2022, \apj, 929, 184
+\bibitem[Ward et al.(2024)]{Ward2024} Ward, C., Gezari, S., Nugent, P., et al. 2024, \apj, 961, 172
+\bibitem[Zeltyn et al.(2024)]{Zeltyn2024} Zeltyn, G., Trakhtenbrot, B., Eracleous, M., et al. 2024, \apj, 966, 85
+\end{thebibliography}
+
+\end{document}
