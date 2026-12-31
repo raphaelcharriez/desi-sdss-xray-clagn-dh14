@@ -1,0 +1,509 @@
+{
+  "targets": {
+    "J115907": {
+      "sdss_name": "SDSS J115907.82+494657.8",
+      "sdss_instrument": "SDSS",
+      "sdss_survey": "sdss",
+      "sdss_fiber_diam_arcsec": 3.0,
+      "desi_fiber_diam_arcsec": 1.5,
+      "synth_sdss_gri": {
+        "g": 19.555,
+        "r": 18.408,
+        "i": 17.913
+      },
+      "sdss_img_fiber_gri": {
+        "g": 19.682,
+        "r": 18.662,
+        "i": 18.166
+      },
+      "sdss_img_cmodel_gri": {
+        "g": 18.148,
+        "r": 17.204,
+        "i": 16.78
+      },
+      "synth_sdss_minus_img_fiber": {
+        "g": -0.127,
+        "r": -0.254,
+        "i": -0.253
+      },
+      "synth_desi_sdss_gri": {
+        "g": 19.051,
+        "r": 18.481,
+        "i": 18.003
+      },
+      "synth_desi_ztf_gri": {
+        "g": 19.03,
+        "r": 18.417,
+        "i": 17.924
+      },
+      "synth_desi_decam_grz": {
+        "g": 19.015,
+        "r": 18.42,
+        "z": 17.802
+      },
+      "ls_tractor_fiber_grz": {
+        "g": 19.809,
+        "r": 18.961,
+        "z": 18.306
+      },
+      "ls_tractor_morph": {
+        "type": "SER",
+        "shape_r": "2.228065",
+        "sersic": "2.934608"
+      },
+      "ps1_mags": {
+        "gMeanPSFMag": 19.328,
+        "gMeanKronMag": 18.177,
+        "rMeanPSFMag": 18.464,
+        "rMeanKronMag": 17.397,
+        "iMeanPSFMag": 18.039,
+        "iMeanKronMag": 16.928
+      },
+      "ztf_contemp_desi": {
+        "zg": {
+          "n": 38,
+          "med": 18.717,
+          "std": 0.087
+        },
+        "zr": {
+          "n": 43,
+          "med": 17.945,
+          "std": 0.09
+        },
+        "zi": {
+          "n": 15,
+          "med": 17.464,
+          "std": 0.064
+        }
+      },
+      "fits_apertures": {
+        "xc": 59.36,
+        "yc": 59.35,
+        "pixscale": 0.262,
+        "bands": {
+          "g": {
+            "bg_nmgy_pix": 0.000881,
+            "flux_1.5arcsec_nmgy": 7.0142,
+            "mag_1.5arcsec": 20.385,
+            "flux_2.0arcsec_nmgy": 10.9407,
+            "mag_2.0arcsec": 19.902,
+            "flux_3.0arcsec_nmgy": 18.9874,
+            "mag_3.0arcsec": 19.304,
+            "flux_6.0arcsec_nmgy": 38.3242,
+            "mag_6.0arcsec": 18.541,
+            "ratio_1p5_over_2p0": 0.6411,
+            "ratio_1p5_over_3p0": 0.3694,
+            "ratio_3p0_over_1p5": 2.707,
+            "ratio_2p0_over_1p5": 1.5598
+          },
+          "r": {
+            "bg_nmgy_pix": 0.001693,
+            "flux_1.5arcsec_nmgy": 18.0467,
+            "mag_1.5arcsec": 19.359,
+            "flux_2.0arcsec_nmgy": 27.5462,
+            "mag_2.0arcsec": 18.9,
+            "flux_3.0arcsec_nmgy": 45.9152,
+            "mag_3.0arcsec": 18.345,
+            "flux_6.0arcsec_nmgy": 88.2686,
+            "mag_6.0arcsec": 17.635,
+            "ratio_1p5_over_2p0": 0.6551,
+            "ratio_1p5_over_3p0": 0.393,
+            "ratio_3p0_over_1p5": 2.5442,
+            "ratio_2p0_over_1p5": 1.5264
+          },
+          "z": {
+            "bg_nmgy_pix": 0.000842,
+            "flux_1.5arcsec_nmgy": 37.9525,
+            "mag_1.5arcsec": 18.552,
+            "flux_2.0arcsec_nmgy": 56.4816,
+            "mag_2.0arcsec": 18.12,
+            "flux_3.0arcsec_nmgy": 90.2403,
+            "mag_3.0arcsec": 17.611,
+            "flux_6.0arcsec_nmgy": 162.7768,
+            "mag_6.0arcsec": 16.971,
+            "ratio_1p5_over_2p0": 0.6719,
+            "ratio_1p5_over_3p0": 0.4206,
+            "ratio_3p0_over_1p5": 2.3777,
+            "ratio_2p0_over_1p5": 1.4882
+          }
+        },
+        "color_gr": {
+          "1.5arcsec": 1.026,
+          "2.0arcsec": 1.002,
+          "3.0arcsec": 0.959,
+          "delta_gr_1p5_minus_2p0": 0.024,
+          "delta_gr_1p5_minus_3p0": 0.067
+        }
+      },
+      "astrometry_vs_gaia": {
+        "gaia_ra": 179.78259559676215,
+        "gaia_dec": 49.782732295426975,
+        "sdss_plug_sep_arcsec": 0.053,
+        "desi_fiber_sep_arcsec": 0.053,
+        "ls_tractor_sep_arcsec": 0.001,
+        "desi_minus_sdss_arcsec": 0.004
+      }
+    },
+    "J130926": {
+      "sdss_name": "SDSS J130926.27+534130.6",
+      "sdss_instrument": "BOSS",
+      "sdss_survey": "eboss",
+      "sdss_fiber_diam_arcsec": 2.0,
+      "desi_fiber_diam_arcsec": 1.5,
+      "synth_sdss_gri": {
+        "g": 19.111,
+        "r": 18.791,
+        "i": 18.323
+      },
+      "sdss_img_fiber_gri": {
+        "g": 19.852,
+        "r": 19.47,
+        "i": 19.042
+      },
+      "sdss_img_cmodel_gri": {
+        "g": 18.327,
+        "r": 17.792,
+        "i": 17.433
+      },
+      "synth_sdss_minus_img_fiber": {
+        "g": -0.741,
+        "r": -0.679,
+        "i": -0.719
+      },
+      "synth_desi_sdss_gri": {
+        "g": 19.512,
+        "r": 19.014,
+        "i": 18.646
+      },
+      "synth_desi_ztf_gri": {
+        "g": 19.481,
+        "r": 18.982,
+        "i": 18.578
+      },
+      "synth_desi_decam_grz": {
+        "g": 19.471,
+        "r": 18.986,
+        "z": 18.573
+      },
+      "ls_tractor_fiber_grz": {
+        "g": 19.457,
+        "r": 19.008,
+        "z": 18.677
+      },
+      "ls_tractor_morph": {
+        "type": "SER",
+        "shape_r": "1.095122",
+        "sersic": "3.327788"
+      },
+      "ps1_mags": {
+        "gMeanPSFMag": 18.872,
+        "gMeanKronMag": 18.334,
+        "rMeanPSFMag": 18.598,
+        "rMeanKronMag": 17.921,
+        "iMeanPSFMag": 18.131,
+        "iMeanKronMag": 17.504
+      },
+      "ztf_contemp_desi": {
+        "zg": {
+          "n": 12,
+          "med": 19.182,
+          "std": 0.091
+        },
+        "zr": {
+          "n": 14,
+          "med": 18.598,
+          "std": 0.063
+        },
+        "zi": {
+          "n": 8,
+          "med": 18.223,
+          "std": 0.085
+        }
+      },
+      "fits_apertures": {
+        "xc": 59.28,
+        "yc": 59.37,
+        "pixscale": 0.262,
+        "bands": {
+          "g": {
+            "bg_nmgy_pix": 0.000634,
+            "flux_1.5arcsec_nmgy": 9.7078,
+            "mag_1.5arcsec": 20.032,
+            "flux_2.0arcsec_nmgy": 14.9961,
+            "mag_2.0arcsec": 19.56,
+            "flux_3.0arcsec_nmgy": 24.4112,
+            "mag_3.0arcsec": 19.031,
+            "flux_6.0arcsec_nmgy": 40.3653,
+            "mag_6.0arcsec": 18.485,
+            "ratio_1p5_over_2p0": 0.6474,
+            "ratio_1p5_over_3p0": 0.3977,
+            "ratio_3p0_over_1p5": 2.5146,
+            "ratio_2p0_over_1p5": 1.5447
+          },
+          "r": {
+            "bg_nmgy_pix": 0.000965,
+            "flux_1.5arcsec_nmgy": 18.8804,
+            "mag_1.5arcsec": 19.31,
+            "flux_2.0arcsec_nmgy": 27.3947,
+            "mag_2.0arcsec": 18.906,
+            "flux_3.0arcsec_nmgy": 41.1704,
+            "mag_3.0arcsec": 18.464,
+            "flux_6.0arcsec_nmgy": 64.6779,
+            "mag_6.0arcsec": 17.973,
+            "ratio_1p5_over_2p0": 0.6892,
+            "ratio_1p5_over_3p0": 0.4586,
+            "ratio_3p0_over_1p5": 2.1806,
+            "ratio_2p0_over_1p5": 1.451
+          },
+          "z": {
+            "bg_nmgy_pix": 0.000856,
+            "flux_1.5arcsec_nmgy": 27.0208,
+            "mag_1.5arcsec": 18.921,
+            "flux_2.0arcsec_nmgy": 38.4033,
+            "mag_2.0arcsec": 18.539,
+            "flux_3.0arcsec_nmgy": 57.1883,
+            "mag_3.0arcsec": 18.107,
+            "flux_6.0arcsec_nmgy": 90.5039,
+            "mag_6.0arcsec": 17.608,
+            "ratio_1p5_over_2p0": 0.7036,
+            "ratio_1p5_over_3p0": 0.4725,
+            "ratio_3p0_over_1p5": 2.1165,
+            "ratio_2p0_over_1p5": 1.4212
+          }
+        },
+        "color_gr": {
+          "1.5arcsec": 0.722,
+          "2.0arcsec": 0.654,
+          "3.0arcsec": 0.567,
+          "delta_gr_1p5_minus_2p0": 0.068,
+          "delta_gr_1p5_minus_3p0": 0.155
+        }
+      },
+      "astrometry_vs_gaia": {
+        "gaia_ra": 197.35952737307383,
+        "gaia_dec": 53.69182459039629,
+        "sdss_plug_sep_arcsec": 0.067,
+        "desi_fiber_sep_arcsec": 0.164,
+        "ls_tractor_sep_arcsec": 0.0,
+        "desi_minus_sdss_arcsec": 0.161
+      }
+    },
+    "J133628": {
+      "sdss_name": "SDSS J133628.61+063933.7",
+      "sdss_instrument": "SDSS",
+      "sdss_survey": "sdss",
+      "sdss_fiber_diam_arcsec": 3.0,
+      "desi_fiber_diam_arcsec": 1.5,
+      "synth_sdss_gri": {
+        "g": 19.14,
+        "r": 18.561,
+        "i": 18.402
+      },
+      "sdss_img_fiber_gri": {
+        "g": 19.621,
+        "r": 18.97,
+        "i": 18.805
+      },
+      "sdss_img_cmodel_gri": {
+        "g": 18.937,
+        "r": 18.255,
+        "i": 17.919
+      },
+      "synth_sdss_minus_img_fiber": {
+        "g": -0.481,
+        "r": -0.409,
+        "i": -0.403
+      },
+      "synth_desi_sdss_gri": {
+        "g": 19.733,
+        "r": 18.895,
+        "i": 18.72
+      },
+      "synth_desi_ztf_gri": {
+        "g": 19.682,
+        "r": 18.871,
+        "i": 18.556
+      },
+      "synth_desi_decam_grz": {
+        "g": 19.658,
+        "r": 18.867,
+        "z": 18.419
+      },
+      "ls_tractor_fiber_grz": {
+        "g": 20.244,
+        "r": 19.476,
+        "z": 18.955
+      },
+      "ls_tractor_morph": {
+        "type": "REX",
+        "shape_r": "0.7588931",
+        "sersic": "1"
+      },
+      "ps1_mags": {
+        "gMeanPSFMag": 18.72,
+        "gMeanKronMag": 18.564,
+        "rMeanPSFMag": 18.783,
+        "rMeanKronMag": 18.419,
+        "iMeanPSFMag": 18.481,
+        "iMeanKronMag": 18.003
+      },
+      "ztf_contemp_desi": {
+        "zg": {
+          "n": 1,
+          "med": 19.681,
+          "std": 0.0
+        }
+      },
+      "fits_apertures": {
+        "xc": 59.58,
+        "yc": 59.25,
+        "pixscale": 0.262,
+        "bands": {
+          "g": {
+            "bg_nmgy_pix": 0.000575,
+            "flux_1.5arcsec_nmgy": 5.7964,
+            "mag_1.5arcsec": 20.592,
+            "flux_2.0arcsec_nmgy": 8.8033,
+            "mag_2.0arcsec": 20.138,
+            "flux_3.0arcsec_nmgy": 14.1006,
+            "mag_3.0arcsec": 19.627,
+            "flux_6.0arcsec_nmgy": 20.5051,
+            "mag_6.0arcsec": 19.22,
+            "ratio_1p5_over_2p0": 0.6584,
+            "ratio_1p5_over_3p0": 0.4111,
+            "ratio_3p0_over_1p5": 2.4326,
+            "ratio_2p0_over_1p5": 1.5188
+          },
+          "r": {
+            "bg_nmgy_pix": 0.001234,
+            "flux_1.5arcsec_nmgy": 14.5125,
+            "mag_1.5arcsec": 19.596,
+            "flux_2.0arcsec_nmgy": 20.8479,
+            "mag_2.0arcsec": 19.202,
+            "flux_3.0arcsec_nmgy": 31.3829,
+            "mag_3.0arcsec": 18.758,
+            "flux_6.0arcsec_nmgy": 43.4533,
+            "mag_6.0arcsec": 18.405,
+            "ratio_1p5_over_2p0": 0.6961,
+            "ratio_1p5_over_3p0": 0.4624,
+            "ratio_3p0_over_1p5": 2.1625,
+            "ratio_2p0_over_1p5": 1.4365
+          },
+          "z": {
+            "bg_nmgy_pix": 0.002303,
+            "flux_1.5arcsec_nmgy": 21.575,
+            "mag_1.5arcsec": 19.165,
+            "flux_2.0arcsec_nmgy": 31.246,
+            "mag_2.0arcsec": 18.763,
+            "flux_3.0arcsec_nmgy": 47.4806,
+            "mag_3.0arcsec": 18.309,
+            "flux_6.0arcsec_nmgy": 68.124,
+            "mag_6.0arcsec": 17.917,
+            "ratio_1p5_over_2p0": 0.6905,
+            "ratio_1p5_over_3p0": 0.4544,
+            "ratio_3p0_over_1p5": 2.2007,
+            "ratio_2p0_over_1p5": 1.4483
+          }
+        },
+        "color_gr": {
+          "1.5arcsec": 0.996,
+          "2.0arcsec": 0.936,
+          "3.0arcsec": 0.869,
+          "delta_gr_1p5_minus_2p0": 0.06,
+          "delta_gr_1p5_minus_3p0": 0.127
+        }
+      },
+      "astrometry_vs_gaia": {
+        "gaia_ra": 204.11923399448008,
+        "gaia_dec": 6.659343393244489,
+        "sdss_plug_sep_arcsec": 0.069,
+        "desi_fiber_sep_arcsec": 0.065,
+        "ls_tractor_sep_arcsec": 0.0,
+        "desi_minus_sdss_arcsec": 0.127
+      }
+    }
+  },
+  "astrometry_control_table": [
+    {
+      "role": "VERIFIED CL-AGN",
+      "name": "SDSS J115907.82+494657.8",
+      "sdss_diam": 3.0,
+      "sdss_to_gaia_arcsec": 0.053,
+      "desi_to_gaia_arcsec": 0.053,
+      "desi_to_sdss_arcsec": 0.004,
+      "ls_to_gaia_arcsec": 0.001
+    },
+    {
+      "role": "VERIFIED CL-AGN",
+      "name": "SDSS J130926.27+534130.6",
+      "sdss_diam": 2.0,
+      "sdss_to_gaia_arcsec": 0.067,
+      "desi_to_gaia_arcsec": 0.164,
+      "desi_to_sdss_arcsec": 0.161,
+      "ls_to_gaia_arcsec": 0.0
+    },
+    {
+      "role": "VERIFIED CL-AGN",
+      "name": "SDSS J133628.61+063933.7",
+      "sdss_diam": 3.0,
+      "sdss_to_gaia_arcsec": 0.069,
+      "desi_to_gaia_arcsec": 0.065,
+      "desi_to_sdss_arcsec": 0.127,
+      "ls_to_gaia_arcsec": 0.0
+    },
+    {
+      "role": "REJECTED OFF-NUCLEAR",
+      "name": "5XMM J155818.6+255126",
+      "sdss_diam": 3.0,
+      "sdss_to_gaia_arcsec": 0.131,
+      "desi_to_gaia_arcsec": 1.988,
+      "desi_to_sdss_arcsec": 1.957,
+      "apparent_delta_ha_sig": -44.1
+    },
+    {
+      "role": "REJECTED OFF-NUCLEAR",
+      "name": "1eRASS J130509.9-033208",
+      "sdss_diam": 3.0,
+      "sdss_to_gaia_arcsec": 0.071,
+      "desi_to_gaia_arcsec": 1.45,
+      "desi_to_sdss_arcsec": 1.45,
+      "apparent_delta_ha_sig": -32.6
+    },
+    {
+      "role": "REJECTED OFF-NUCLEAR",
+      "name": "1eRASS J085443.6+401909",
+      "sdss_diam": 3.0,
+      "sdss_to_gaia_arcsec": 0.056,
+      "desi_to_gaia_arcsec": 1.622,
+      "desi_to_sdss_arcsec": 1.635,
+      "apparent_delta_ha_sig": -32.6
+    },
+    {
+      "role": "REJECTED OFF-NUCLEAR",
+      "name": "1eRASS J125029.1+063612",
+      "sdss_diam": 3.0,
+      "sdss_to_gaia_arcsec": 0.069,
+      "desi_to_gaia_arcsec": 1.786,
+      "desi_to_sdss_arcsec": 1.793,
+      "apparent_delta_ha_sig": -14.3
+    },
+    {
+      "role": "REJECTED OFF-NUCLEAR",
+      "name": "1eRASS J031403.6-071340",
+      "sdss_diam": 3.0,
+      "sdss_to_gaia_arcsec": 0.204,
+      "desi_to_gaia_arcsec": 1.665,
+      "desi_to_sdss_arcsec": 1.503,
+      "apparent_delta_ha_sig": -4.8
+    },
+    {
+      "role": "REJECTED OFF-NUCLEAR",
+      "name": "5XMM J163118.6+244243",
+      "sdss_diam": 3.0,
+      "sdss_to_gaia_arcsec": 0.136,
+      "desi_to_gaia_arcsec": 1.937,
+      "desi_to_sdss_arcsec": 1.839,
+      "apparent_delta_ha_sig": -2.1
+    }
+  ]
+}

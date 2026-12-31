@@ -1,0 +1,45 @@
+================================================================================
+ASTRONOMER'S TELEGRAM (ATel) SUBMISSION PACKET — READY TO SUBMIT
+Portal: https://www.astronomerstelegram.org/
+================================================================================
+
+[TITLE]
+Live Optical Rebrightening and Candidate Spectroscopic Re-Ignition of the DESI Turn-Off Changing-Look AGN SDSS J130926.27+534130.6 (ZTF18aaqkfet)
+
+[SUBJECTS (select checkboxes on ATel form)]
+Optical, Infra-Red, X-ray, AGN, Quasar, Request for Observations, Transient
+
+[TWEET (<= 240 chars)]
+Live optical rebrightening (dg = -0.80 mag, g = 18.43, bluer-when-brighter) + May 2024 NEOWISE rebound in known DESI turn-off CL-AGN SDSS J130926.27+534130.6 (z=0.1823). Candidate repeating CL-AGN; 15-20 min optical spectrum requested!
+
+[TARGET COORDINATES (ICRS / J2000 — Gaia DR3 Nucleus)]
+RA  = 13:09:26.29  (197.359526 deg)
+Dec = +53:41:30.57 (+53.691824 deg)
+z   = 0.18233 (d_L = 884 Mpc)
+IDs = SDSS J130926.27+534130.6 / 5XMM J130926.2+534131 / ZTF18aaqkfet / DESI 39633304386798630
+
+[OBSERVABILITY NOTE (Northern Hemisphere, Dec 2026 - Jun 2027)]
+At Dec = +53.69 deg, the target is circumpolar from mid-northern latitudes (>37 deg N)
+and rises cleanly in the second half of the night in January (transiting at airmass ~1.05
+around 06:30 local time in early January, moving into prime all-night visibility Feb-May).
+Current brightness: g ~ 18.4, r ~ 18.1 AB (15-20 min exposure on a 2-4m spectrograph).
+
+--------------------------------------------------------------------------------
+[TELEGRAM BODY — COPY-PASTE BELOW]
+--------------------------------------------------------------------------------
+
+We report a sustained, nuclear, bluer-when-brighter optical rebrightening of the changing-look active galactic nucleus (CL-AGN) SDSS J130926.27+534130.6 (RA = 13:09:26.29, Dec = +53:41:30.57 J2000 [Gaia DR3]; z = 0.18233; 5XMM J130926.2+534131; ZTF18aaqkfet; DESI TARGETID 39633304386798630), making it a high-priority candidate repeating CL-AGN for rapid optical spectroscopic follow-up.
+
+1. Prior Spectroscopic Turn-Off (2016 -> 2022):
+Between SDSS-IV/eBOSS spectroscopy on 2016-05-11 (MJD 57519; plate 8218, fiber 116; 2.0" fiber) and DESI DR1 spectroscopy on 2022-01-20 (MJD 59599.5; 1.5" fiber), SDSS J130926.27+534130.6 underwent a strong turn-off transition cataloged by Guo et al. (2025, ApJS, 278, 28; J/ApJS/278/28). Independent joint two-epoch spectral decomposition (tied 5-component Yip et al. 2004 host galaxy template + per-epoch AGN power-law + Boroson & Green 1992 Fe II pseudo-continuum, separating broad/narrow components at FWHM = 1200 km/s) confirms that broad H-beta faded from 369.8 +/- 9.5 to 123.9 +/- 42.4 x 10^-17 erg s^-1 cm^-2 (F_sigma,dim = 2.9 sigma; [O III]-normalized R > 3.7 at 3 sigma; N_sigma = 7.8 sigma) and broad H-alpha dropped by a factor of R = 4.02 +/- 0.10 ([O III]-normalized; raw unscaled R = 3.19 +/- 0.08; N_sigma = 81.8 sigma; EW 149 -> 63 A), consistent with the official DESI DR1 agngal/FastSpecFit VAC. Direct 5x5 sub-pixel Legacy Survey DR10 aperture photometry confirms non-grey aperture chromaticity between 1.5" and 2.0" is <= 0.068 mag, and raw [O III] 5007 flux agrees within 8% (DESI slightly higher), ruling out fiber-drop or aperture artifacts. In parallel, NEOWISE-R L1b photometry faded monotonically from W1 = 13.88, W2 = 13.06 (2016) to a minimum of W1 = 14.53 +/- 0.03, W2 = 13.88 +/- 0.05 in late 2023.
+
+2. Live Optical Rebrightening & Mid-IR Rebound (2024 - 2025):
+Following its 2022 minimum (ZTF DR median g = 19.23, r = 18.63; coinciding with the DESI turned-off spectrum), public ZTF DR photometry (3,781 clean epochs passing catflags = 0, limitmag > 19.2, airmass < 2.0) and ALeRCE difference-image alerts (ZTF18aaqkfet; 57 consecutive positive isdiffpos = +1 detections in 2025 through MJD 60859.3 / 2025-07-03 with median drb = 0.999, 0 negative detections) reveal a sustained brightening reaching g = 18.43 (dg = -0.80 mag) and r = 18.09 (dr = -0.54 mag) in mid-2025. The rise is independently confirmed across both overlapping ZTF fields/quadrants (field 790/5/4: dg = -0.741 mag, dr = -0.508 mag; field 791/8/3: dg = -0.809 mag, dr = -0.543 mag), while three nearby Gaia DR3 field comparison stars (124"-180" away; 13,084 total epochs, including a matched-brightness g = 19.18 star) remain flat to 0.005-0.013 mag across 2022-2025.
+
+Paired (<= 3 d) ZTF colors (1,528 pairs) follow a strong bluer-when-brighter AGN track, shifting from g - r = +0.591 in 2022 to g - r = +0.308 in 2025 (Spearman rho = +0.729, p = 7.8e-254; linear slope d(g-r)/dg = +0.483). Moreover, the final NEOWISE-R semi-annual visit prior to mission end (MJD 60441.9 / 2024-05-11) already captured a >3 sigma mid-IR rebound (W1 = 14.377 +/- 0.030, -0.154 mag [3.6 sigma]; W2 = 13.694 +/- 0.047, -0.181 mag [3.2 sigma]; W1 - W2 reddening from 0.647 to 0.697), tracking the onset of the optical rise.
+
+3. Nuclear Astrometry (Ruling Out an Off-Nuclear Supernova):
+Direct ZTF DR PSF astrometry in Field 791 shifts by only dRA = +0.006", dDec = +0.032" (total 0.033" ~ 100 pc) between the 2022 dim state (N = 84) and 2025 bright state (N = 23). While pooled ALeRCE difference-image alerts show an apparent +0.32" East shift in 2025, splitting by reference-image ID (rfid) reveals that this is purely a registration dipole in ZTF Field 791 (rfid 791120130 flips symmetrically from dRA = -0.17" West for isdiffpos = -1 in 2018-2023 to +0.41" East for isdiffpos = +1 in 2025), whereas well-registered Field 790 alerts (rfid 790120119, N = 18 in 2025) match the 2020-2023 nuclear position to 0.007" (7 mas). Combined with the >2 yr monotonic rise and May 2024 NEOWISE rebound, an off-nuclear supernova is ruled out at >6 sigma.
+
+4. Request for Spectroscopic Follow-Up:
+We emphasize that this 2024-2025 rise is currently a photometric rebrightening / candidate spectroscopic re-ignition pending new optical spectroscopy. With a relatively modest virial black hole mass (log M_BH/M_sun ~ 7.44), SDSS J130926.27+534130.6 is well-matched to multi-year state cycling. At g ~ 18.4 (r ~ 18.1) and Dec = +53.7 deg, a ~15-20 min optical spectrum on a 2-4 m telescope covering 4500-8000 A (rest-frame H-beta through H-alpha) will immediately test whether broad Balmer emission has re-emerged. Supporting figures, scripts, and audited data products are archived at https://doi.org/10.5281/zenodo.25818034 (v1.1.0) and https://github.com/raphaelcharriez/desi-sdss-xray-clagn-dh14.
